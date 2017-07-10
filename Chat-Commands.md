@@ -96,4 +96,15 @@ Handles safe start starting/stopping.
 
 `#ss <state>`
 
-State can be either `on` or `off`.
+State can be either `on` or `off`. Can only be used by logged in admin.
+
+## #end
+
+Ends the mission with the given debriefing class.
+
+#### Syntax
+
+`#end <debriefing>`
+
+Debriefing can be one of `blufor`, `opfor`, `indfor`, `completed`, `failed` or `draw`. You can supply just the first character or the full text, eg. `#end b` or `#end blufor`.
+
