@@ -87,3 +87,13 @@ Will whisper the given player with the given message. Whisper will show a hint t
 `#spec`
 
 Will open the spectator interface.
+
+## #ss
+
+Handles safe start starting/stopping.
+
+#### Syntax
+
+`#ss <state>`
+
+State can be either `on` or `off`.
