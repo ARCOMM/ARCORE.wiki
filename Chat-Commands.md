@@ -106,5 +106,5 @@ Ends the mission with the given debriefing class.
 
 `#end <debriefing>`
 
-Debriefing can be one of `blufor`, `opfor`, `indfor`, `completed`, `failed` or `draw`. You can supply just the first character or the full text, eg. `#end b` or `#end blufor`.
+Debriefing can be one of `blufor`, `opfor`, `indfor`, `completed`, `failed` or `draw`. You can supply just the first character or the full text, eg. `#end b` or `#end blufor`. Can only be used by logged in admin.
 
