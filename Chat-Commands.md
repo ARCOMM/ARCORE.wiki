@@ -46,7 +46,7 @@ Will add the given radio to the local player. Eg. `#radio 343`, `#radio 148` or 
 
 ## #rp
 
-#### Syntax 1
+#### Syntax
 
 `#rp`
 
