@@ -52,12 +52,6 @@ Will add the given radio to the local player. Eg. `#radio 343`, `#radio 148` or 
 
 Will reset the local player's position to the nearest safe position. Eg. `#rp`
 
-#### Syntax 2
-
-`#rp <player_name>`
-
-Will reset the given player's position to the nearest safe position. Eg. `#rp bob`
-
 ## #heal
 
 #### Syntax 1
